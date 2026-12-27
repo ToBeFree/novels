@@ -13,7 +13,11 @@ Drei Unendlich-Zeichen in der Mitte, für Zeitsprünge:
 
 ------------------------------
 
-Kursiver Text:
+Kursiver Text für Betonung:
+
+\emph{    }
+
+Kursiver Text aus anderen Gründen:
 
 \textit{    }
 
